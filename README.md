@@ -1,4 +1,4 @@
-# PC Health Check
+# pc-health-check
 
 Script em lote (`.bat`) para Windows 10/11 que automatiza uma rotina completa de verificação e reparo do sistema. Pensado para ser executado após falhas como tela azul (BSOD) ou desligamentos forçados.
 
